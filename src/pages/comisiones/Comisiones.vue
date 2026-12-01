@@ -416,6 +416,90 @@ const selectedService = ref<string | null>(null)
         </div>
     </div>
 
+    <section class="mb-20">
+
+    <div class="text-center mb-10">
+        <h2 class="playfair-display text-3xl mb-3">
+        Terms of Service
+        </h2>
+        <p class="text-sm text-[#75513D]">
+        Please read these guidelines before commissioning artwork.
+        </p>
+    </div>
+
+    <div class="bg-[#F5EBDD] rounded-lg shadow-md p-6 md:p-10 max-w-4xl mx-auto">
+
+
+        <div class="mb-8">
+        <h3 class="playfair-display text-xl mb-4">01. General Rules</h3>
+
+        <div class="mb-5">
+            <h4 class="text-sm font-semibold mb-2">I will draw:</h4>
+            <ul class="list-disc list-inside text-sm leading-8 text-[#75513D]">
+            <li>Original characters</li>
+            <li>Fanart of existing characters</li>
+            <li>Selfship / OC x canon character</li>
+            <li>Suggestive content</li>
+            <li>MLP / Ponies</li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="text-sm font-semibold mb-2">I will not draw:</h4>
+            <ul class="list-disc list-inside text-sm leading-8 text-[#75513D]">
+            <li>Full NSFW unless discussed in advance</li>
+            <li>Gore / Excessive violence</li>
+            <li>Hate symbols / Offensive content</li>
+            <li>Mechanical / Robotic designs</li>
+            <li>Overly complex designs (e.g. mechas, intricate armor, etc.)</li>
+            <li>Excessively detailed backgrounds</li>
+            <li>Any content that goes against my personal values or beliefs</li>
+            <li>Realism</li>
+            </ul>
+        </div>
+        </div>
+
+   
+        <div class="mb-8">
+        <h3 class="playfair-display text-xl mb-3">02. Payment</h3>
+        <p class="text-sm leading-7 text-[#75513D]">
+            The payment for any commission must be made after I send the first sketch and before I start the final rendering unless it's a sketch, in that case the payment must be made before I start working on it. I accept payments through PayPal or other agreed-upon methods. Please note that I will not begin working on the final piece until the payment has been received.
+        </p>
+        </div>
+
+    
+        <div class="mb-8">
+        <h3 class="playfair-display text-xl mb-3">03. Revisions</h3>
+        <p class="text-sm leading-7 text-[#75513D]">
+            I will provide a limited number of revisions during the sketch phase. Once the final rendering has begun, only minor adjustments will be accepted. Major changes or additional revisions may incur extra charges. Please communicate your feedback clearly and promptly during the sketch process to ensure a smooth revision process.
+        </p>
+        </div>
+
+        <div class="mb-8">
+        <h3 class="playfair-display text-xl mb-3">04. Delivery</h3>
+        <p class="text-sm leading-7 text-[#75513D]">
+            Once the final artwork is completed and approved, I will deliver the high-resolution digital file to you via email or a file-sharing service. Please ensure that your contact information is accurate and up-to-date to avoid any delivery issues. If you do not receive the file within a reasonable timeframe, please contact me to resolve the issue.
+        </p>
+        </div>
+
+        <div class="mb-8">
+        <h3 class="playfair-display text-xl mb-3">05. Usage Rights</h3>
+        <p class="text-sm leading-7 text-[#75513D]">
+            My artwork is for personal use only. You may not use it for commercial purposes, resell it, or claim it as your own. If you wish to use the artwork for commercial purposes, please contact me to discuss licensing options. You may share the artwork on social media or other platforms, but please credit me as the artist and provide a link to my portfolio or social media accounts.
+        </p>
+        </div>
+
+        <div>
+        <h3 class="playfair-display text-xl mb-3">06. Refunds & Cancellations</h3>
+        <p class="text-sm leading-7 text-[#75513D]">
+            I will only provide refunds in cases where I am unable to complete the commission due to unforeseen circumstances or if you are not satisfied with the sketch. If you wish to cancel a commission, please notify me before the process begins. Please understand that once the final artwork has been delivered, no refunds will be issued.
+        </p>
+        </div>
+
+    </div>
+    </section>
+
+
     </main>
 
   </div>
