@@ -15,9 +15,35 @@
     <h2 class="playfair-display text-3xl">Drawing</h2>
 
     <p class="text-sm leading-7">
-      A collection of my traditional drawings and sketches.
+      A collection of my traditional drawings and sketches. Click on the images for a closer look!
     </p>
 
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+        <img src="/images/Mujer.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Mujer.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+
+        <img src="/images/Torso.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Torso.JPG'"
+           class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+
+        <img src="/images/Limones.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Limones.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+
+         <img src="/images/Cafe.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Cafe.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+    </div>
    
   </div>
 </template>
