@@ -19,7 +19,7 @@ const selectedImage = ref<string | null>(null)
     <h2 class="playfair-display text-3xl">Character Design</h2>
 
     <p class="text-sm leading-7">
-      A collection of my original characters and character design projects.
+      A collection of my original characters and character design projects. Click on the images for a closer look!
     </p>
 
    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">

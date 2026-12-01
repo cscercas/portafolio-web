@@ -19,7 +19,7 @@ const selectedImage = ref<string | null>(null)
     <h2 class="playfair-display text-3xl">Fanart</h2>
 
     <p class="text-sm leading-7">
-      A selection of fanart inspired by my favourite games, characters and media.
+      A selection of fanart inspired by my favourite games, characters and media. Click on the images for a closer look!
     </p>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
