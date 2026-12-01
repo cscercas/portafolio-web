@@ -3,7 +3,13 @@ import { ref } from 'vue'
 import { Button } from '@/components/ui/button'
 import { X } from '@lucide/vue';
 
-const selectedImage = ref<string | null>(null)
+const selectedImage = ref<{
+  src: string
+  title: string
+  technique: string
+  year: string
+  dimensions: string
+} | null>(null)
 </script>
 <template>
   <div class="flex flex-col gap-6">
@@ -26,46 +32,100 @@ const selectedImage = ref<string | null>(null)
 
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
 
-        <img src="/images/Manzana.JPG"
-            alt="Digital illustration"
-            @click="selectedImage = '/images/Manzana.JPG'"
-            class="w-full h-auto rounded-md aspect-square object-contain cursor-pointer hover:opacity-90 transition" />
-
+        <img
+        src="/images/Manzana.JPG"
+        class="w-full h-auto rounded-md cursor-pointer hover:opacity-90 transition"
+        @click="selectedImage = {
+            src: '/images/Manzana.JPG',
+            title: 'Apple trend',
+            technique: 'Digital illustration',
+            year: '2025',
+            dimensions: '2062 x 2062 px'
+        }"
+        />
         <img src="/images/Nanami.JPG"
             alt="Digital illustration"
-            @click="selectedImage = '/images/Nanami.JPG'"
+            @click="selectedImage = {
+                src: '/images/Nanami.JPG',
+                title: 'Commission',
+                technique: 'Digital illustration',
+                year: '2025',
+                dimensions: '5796 x 4140 px'
+            }"
             class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
 
         <img src="/images/Playa.JPG"
             alt="Digital illustration"
-            @click="selectedImage = '/images/Playa.JPG'"
+            @click="selectedImage = {
+                src: '/images/Playa.JPG',
+                title: 'Landscape study',
+                technique: 'Digital illustration',
+                year: '2023',
+                dimensions: '3000 x 3000 px'
+            }"
             class="w-full h-auto rounded-md aspect-square object-contain cursor-pointer hover:opacity-90 transition" />
 
          <img src="/images/Atardecer.JPG"
             alt="Digital illustration"
-            @click="selectedImage = '/images/Atardecer.JPG'"
+            @click="selectedImage = {
+                src: '/images/Atardecer.JPG',
+                title: 'Commission',
+                technique: 'Digital illustration',
+                year: '2026',
+                dimensions: '5000 x 4000 px'
+            }"
             class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
 
     </div>
 
     <div
         v-if="selectedImage"
-        class="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4"
+        class="fixed inset-0 z-50 bg-brown/85 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto"
         @click="selectedImage = null"
         >
-        <Button
-            class="absolute top-6 right-6 w-10 h-10 flex items-center justify-center rounded-full bg-[#F5EBDD] text-[#75513D] text-2xl shadow-md hover:bg-cream hover:scale-110 transition duration-200"
-            @click="selectedImage = null"
-        >
-           <X :size="22" />
-        </Button>
-
-        <img
-            :src="selectedImage"
-            class="max-w-[90vw] max-h-[85vh] object-contain rounded-md"
+        <div
+            class="relative w-full max-w-3xl bg-[#F5EBDD] rounded-lg shadow-2xl p-5 md:p-8 my-auto"
             @click.stop
-        />
-    </div>
+        >
+        
+            <Button
+            class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center rounded-full bg-cream text-[#75513D] hover:bg-[#B9A58E] hover:scale-110 transition"
+            @click="selectedImage = null"
+            >
+            <X :size="22" />
+            </Button>
+
+        
+            <img
+            :src="selectedImage.src"
+            class="w-full max-h-[60vh] object-contain rounded-md"
+            />
+
+            <div class="mt-6 border-t border-[#B9A58E] pt-5">
+
+            <h2 class="playfair-display text-2xl text-brown mb-4">
+                {{ selectedImage.title }}
+            </h2>
+
+            <p class="text-xs tracking-widest text-[#75513D] mb-4">
+                TECHNICAL INFORMATION
+            </p>
+
+            <div class="grid grid-cols-2 gap-y-3 text-sm text-brown">
+
+                <span class="font-medium">Technique</span>
+                <span>{{ selectedImage.technique }}</span>
+
+                <span class="font-medium">Year</span>
+                <span>{{ selectedImage.year }}</span>
+
+                <span class="font-medium">Dimensions</span>
+                <span>{{ selectedImage.dimensions }}</span>
+
+            </div>
+            </div>
+        </div>
+        </div>
 
   </div>
 </template>
