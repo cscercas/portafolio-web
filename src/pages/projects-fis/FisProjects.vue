@@ -25,7 +25,7 @@ import { House } from '@lucide/vue';
 
   <div class="p-12 md:p-16 border-r border-[#B9A58E] flex flex-col justify-center">
 
-    <h1 class="playfair-display text-5xl mb-8">
+    <h1 class="playfair-display text-3xl sm:text-4xl md:text-5xl mb-8">
       Traditional Art
     </h1>
 
