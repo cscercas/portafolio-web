@@ -9,7 +9,7 @@ const selectedImage = ref<string | null>(null)
 <template>
   <div class="flex flex-col gap-6">
     <RouterLink
-      to="/arte-tradicional"
+      to="/proyectos-fisicos"
       class="flex items-center gap-2 text-sm text-[#75513D] hover:opacity-60 transition"
     >
       <span>←</span>
@@ -22,7 +22,7 @@ const selectedImage = ref<string | null>(null)
       A collection of my traditional drawings and sketches. Click on the images for a closer look!
     </p>
 
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
 
         <img src="/images/Mujer.JPG"
             alt="Digital illustration"
