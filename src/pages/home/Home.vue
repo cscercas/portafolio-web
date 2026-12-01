@@ -9,7 +9,7 @@
       <div class= "flex justify-between items-center"> 
 
         <h1 class="playfair-display text-3xl">
-          MEL'S LIBRARY
+          MEL'S LIBRARY 𓍊𓋼𓍊𖡼.𖤣𖥧𖡼.𖤣𖥧𓋼𓍊𓋼
         </h1>
         
         <span class="text-sm tracking-widest">
@@ -158,7 +158,35 @@
   <div class="h-5 bg-brown rounded-sm shadow-md"></div>
 </main>
   
+<footer class="px-6 pb-8 bg-cream text-brown">
 
+  <div class="max-w-5xl mx-auto border-t border-[#75513D]/30 pt-8">
+
+    <div class="flex flex-col items-center text-center gap-3">
+
+      <h2 class="playfair-display text-2xl italic">
+        Thank you for visiting!
+      </h2>
+
+      <p class="text-xs text-[#75513D] leading-6">
+        I hope you enjoyed exploring my little library.
+      </p>
+
+      <div class="flex items-center gap-2 text-xs text-[#75513D] mt-2">
+        <span>✧</span>
+        <span>Made with love by Mel · 2026</span>
+        <span>✧</span>
+      </div>
+
+      <p class="text-[10px] text-[#75513D]/70 mt-1">
+        © All rights reserved.
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
 
   </div>
 </template>
