@@ -1,13 +1,14 @@
 <script setup lang="ts">
-import { House } from '@lucide/vue';
+import { House, X } from '@lucide/vue';
+import { ref } from 'vue'
 
+const selectedService = ref<string | null>(null)
 
 </script>
 
 <template>
   <div class="min-h-screen bg-cream text-brown">
 
-    <!-- HEADER -->
     <header class="flex justify-between items-center px-6 md:px-8 py-5 border-b border-[#75513D]/30">
 
       <RouterLink
@@ -50,7 +51,6 @@ import { House } from '@lucide/vue';
     </section>
 
 
-    <!-- AVAILABLE SERVICES -->
     <section class="mb-20">
 
     <div class="text-center mb-10">
@@ -59,14 +59,17 @@ import { House } from '@lucide/vue';
         </h2>
 
         <p class="text-sm text-[#75513D]">
-        Choose the type of artwork you'd like to commission.
+        Choose the type of artwork you're interested in and check out the details of each service.
         </p>
     </div>
 
     
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
-        <div class="bg-[#F5EBDD] rounded-lg overflow-hidden shadow-md">
+        <div 
+         @click="selectedService = 'portrait'"
+        class="bg-[#F5EBDD] rounded-lg overflow-hidden shadow-md cursor-pointer hover:-translate-y-1 transition duration-300"
+        >
         <img
             src="/images/Zeli.JPG"
             alt="Portrait commission example"
@@ -89,7 +92,10 @@ import { House } from '@lucide/vue';
         </div>
 
        
-        <div class="bg-[#F5EBDD] rounded-lg overflow-hidden shadow-md">
+        <div  
+        @click="selectedService = 'half-body'"
+        class="bg-[#F5EBDD] rounded-lg overflow-hidden shadow-md cursor-pointer hover:-translate-y-1 transition duration-300"
+        >
         <img
             src="/images/Atardecer.JPG"
             alt="Half body commission example"
@@ -112,7 +118,10 @@ import { House } from '@lucide/vue';
         </div>
 
         
-        <div class="bg-[#F5EBDD] rounded-lg overflow-hidden shadow-md">
+        <div  
+        @click="selectedService = 'full-body'"
+        class="bg-[#F5EBDD] rounded-lg overflow-hidden shadow-md cursor-pointer hover:-translate-y-1 transition duration-300"
+        >
         <img
             src="/images/Brymina.JPG"
             alt="Full body commission example"
@@ -138,6 +147,96 @@ import { House } from '@lucide/vue';
 
     </section>
 
+    <div v-if="selectedService === 'portrait'">
+    
+    
+    
+        <div
+        v-if="selectedService === 'portrait'"
+        class="fixed inset-0 z-50 bg-brown/80 backdrop-blur-sm flex items-center justify-center p-4"
+        @click="selectedService = null"
+        >
+        <div
+            class="relative bg-cream text-brown w-full max-w-2xl max-h-[85vh] overflow-y-auto rounded-lg shadow-2xl p-8 md:p-10"
+            @click.stop
+        >
+            
+            <Button
+            @click="selectedService = null"
+            class="absolute top-4 right-5 text-2xl hover:opacity-60 transition"
+            >
+            <X :size="22" />
+            </Button>
+
+            <h2 class="playfair-display text-3xl mb-4">
+            Portrait
+            </h2>
+
+            <p class="text-sm leading-7 text-[#75513D] mb-8">
+            A detailed portrait of your favourite character or original character. The illustration is from the chest up.
+            </p>
+
+            
+            <div class="bg-cream rounded-md p-5 mb-8">
+            <h3 class="playfair-display text-xl mb-3">
+                What's included?
+            </h3>
+
+            <ul class="text-sm leading-7 list-disc list-inside">
+                <li>One character portrait</li>
+                <li>Custom background colour</li>
+                <li>High-resolution digital file</li>
+                <li>Minor revisions</li>
+            </ul>
+            </div>
+
+            
+            <h3 class="playfair-display text-2xl mb-2">
+            Pricing options
+            </h3>
+
+            <p class="text-sm text-[#75513D] mb-5">
+            The final price depends on the level of detail and rendering.
+            </p>
+
+            <div class="flex flex-col gap-3 mb-8">
+
+            <div class="border border-[#B9A58E] rounded-md p-4">
+                <h4 class="font-semibold mb-1">Sketch</h4>
+                <p class="text-sm text-[#75513D]">
+                A loose sketch with minimal details ➜ €5
+                </p>
+            </div>
+
+            <div class="border border-[#B9A58E] rounded-md p-4">
+                <h4 class="font-semibold mb-1">Base Color</h4>
+                <p class="text-sm text-[#75513D]">
+                Clean lineart with flat colours and simple shading ➜ €7
+                </p>
+            </div>
+
+            <div class="border border-[#B9A58E] rounded-md p-4">
+                <h4 class="font-semibold mb-1">Full Render</h4>
+                <p class="text-sm text-[#75513D]">
+                Fully rendered artwork with detailed lighting, shading and finishing touches ➜ €10
+                </p>
+            </div>
+
+            </div>
+
+            <div class="bg-cream rounded-md p-5">
+            <h3 class="playfair-display text-xl mb-2">
+                Additional characters
+            </h3>
+
+            <p class="text-sm leading-7 text-[#75513D]">
+                Each additional character adds 50% to the base price.
+            </p>
+            </div>
+
+        </div>
+        </div>
+    </div>
 
 
     </main>
