@@ -3,6 +3,7 @@ import Comisiones from "@/pages/comisiones/Comisiones.vue";
 import Contacto from "@/pages/contacto/Contacto.vue";
 import Home from "@/pages/home/Home.vue";
 import CharacterDesign from "@/pages/projects-dig/CharacterDesign.vue";
+import DigitalArtIndex from "@/pages/projects-dig/DigitalArtIndex.vue";
 import DigProjects from "@/pages/projects-dig/DigProjects.vue";
 import Fanart from "@/pages/projects-dig/Fanart.vue";
 import Illustration from "@/pages/projects-dig/Illustration.vue";
@@ -33,6 +34,11 @@ export const router = createRouter({
       name: 'proyectosdig',
       component: DigProjects,
       children: [ 
+        {
+          path: '',
+          name: 'digitalindex',
+          component: DigitalArtIndex
+        },
         {
          path: 'illustration',
         name: 'illustration',
