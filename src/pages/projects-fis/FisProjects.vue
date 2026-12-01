@@ -29,6 +29,12 @@ import { House } from '@lucide/vue';
       Traditional Art
     </h1>
 
+    <div class="flex items-center gap-3 mb-8">
+    <div class="h-px flex-1 bg-terracotta"></div>
+    <span class="text-plum">·༻𐫱༺·</span>
+    <div class="h-px flex-1 bg-terracotta"></div>
+    </div>
+
     <p class="text-base leading-8">
       Welcome to my traditional art collection.
       Here you can explore my drawings,

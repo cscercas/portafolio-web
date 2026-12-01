@@ -30,6 +30,12 @@ import { House } from '@lucide/vue';
       Digital Art
     </h1>
 
+    <div class="flex items-center gap-3 mb-8">
+    <div class="h-px flex-1 bg-sage"></div>
+    <span class="text-dustyblue">·༻𐫱༺·</span>
+    <div class="h-px flex-1 bg-sage"></div>
+    </div>
+
     <p class="text-base leading-8">
       Welcome to my digital art collection.
       Here you can explore my illustrations,
