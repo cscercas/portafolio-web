@@ -4,6 +4,26 @@ import { Icon } from '@iconify/vue';
 
 import { ref } from 'vue'
 
+import { useForm } from 'vee-validate'
+
+import {
+  FormControl,
+  FormField,
+  FormItem,
+  FormLabel,
+  FormMessage,
+} from '@/components/ui/form'
+
+import { Input } from '@/components/ui/input'
+import { Textarea } from '@/components/ui/textarea'
+import { Button } from '@/components/ui/button'
+
+const { handleSubmit } = useForm()
+
+const onSubmit = handleSubmit((values) => {
+  console.log(values)
+})
+
 const showDiscord = ref(false)
 
 </script>
@@ -27,7 +47,6 @@ const showDiscord = ref(false)
         grid grid-cols-1 md:grid-cols-2
         bg-[#F5EBDD] rounded-lg shadow-xl overflow-hidden">
 
-        <!-- LEFT PAGE -->
         <div class="p-8 md:p-12 lg:p-16
         flex flex-col justify-center
         border-b md:border-b-0 md:border-r
@@ -54,14 +73,14 @@ const showDiscord = ref(false)
                 <span class="text-sm">Instagram</span>
             </a>
 
-           <Button
+           <button
                 type="button"
-                @click="showDiscord = true"
-                class="flex items-center gap-3 hover:opacity-60 transition"
+                @click="showDiscord = !showDiscord"
+                class="flex items-center gap-3 bg-transparent! border-0! p-0! m-0 rounded-none shadow-none text-brown text-left text-sm font-normal hover:bg-transparent hover:opacity-60 transition cursor-pointer"
                 >
                 <Icon icon="ic:baseline-discord" width="22" />
-                <span class="text-sm">Discord</span>
-            </Button>
+                <span>Discord</span>
+            </button>
 
             <div
                 v-if="showDiscord"
@@ -79,21 +98,20 @@ const showDiscord = ref(false)
                 </Button>
             </div>
 
-            <p class="text-sm text-cream">my username is <strong>caospiece</strong> ! send me a friend request</p>
+            <p class="text-sm text-cream">My username is <strong>caospiece</strong> ! Send me a friend request</p>
             </div>
 
             <a
             href="mailto:caospiece@gmail.com"
             class="flex items-center gap-3 hover:opacity-60 transition"
             >
-            <Icon icon="mdi:email-outline" width="22" />
+            <Mail :width="22" />
             <span class="text-sm">Email</span>
             </a>
 
             </div>
         </div>
 
-        <!-- RIGHT PAGE -->
         <div class="p-8 md:p-12 lg:p-16
         flex flex-col justify-center">
 
@@ -106,6 +124,64 @@ const showDiscord = ref(false)
             </p>
 
             <!-- FORM GOES HERE -->
+
+            <form @submit="onSubmit" class="flex flex-col gap-5">
+
+            <!-- NAME -->
+            <FormField v-slot="{ componentField }" name="name">
+                <FormItem>
+                <FormLabel class="text-brown">Name</FormLabel>
+                <FormControl>
+                    <Input
+                    placeholder="Your name"
+                    v-bind="componentField"
+                    class="bg-[#F5EBDD] border-[#B9A58E]"
+                    />
+                </FormControl>
+                <FormMessage />
+                </FormItem>
+            </FormField>
+
+            <!-- EMAIL -->
+            <FormField v-slot="{ componentField }" name="email">
+                <FormItem>
+                <FormLabel class="text-brown">Email</FormLabel>
+                <FormControl>
+                    <Input
+                    type="email"
+                    placeholder="your@email.com"
+                    v-bind="componentField"
+                    class="bg-[#F5EBDD] border-[#B9A58E]"
+                    />
+                </FormControl>
+                <FormMessage />
+                </FormItem>
+            </FormField>
+
+            <!-- MESSAGE -->
+            <FormField v-slot="{ componentField }" name="message">
+                <FormItem>
+                <FormLabel class="text-brown">Message</FormLabel>
+                <FormControl>
+                    <Textarea
+                    placeholder="Write your message here..."
+                    v-bind="componentField"
+                    class="bg-[#F5EBDD] border-[#B9A58E] min-h-32 resize-y"
+                    />
+                </FormControl>
+                <FormMessage />
+                </FormItem>
+            </FormField>
+
+            <!-- SUBMIT -->
+            <Button
+                type="submit"
+                class="bg-[#75513D] hover:bg-brown text-[#F5EBDD] w-full"
+            >
+                Send message
+            </Button>
+
+            </form>
 
         </div>
 
