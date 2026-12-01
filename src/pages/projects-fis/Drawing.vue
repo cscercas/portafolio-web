@@ -1,5 +1,9 @@
 <script setup lang="ts">
+import { ref } from 'vue'
+import { Button } from '@/components/ui/button'
+import { X } from '@lucide/vue';
 
+const selectedImage = ref<string | null>(null)
 </script>
 
 <template>
@@ -45,6 +49,25 @@
 
     </div>
    
+    <div
+        v-if="selectedImage"
+        class="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4"
+        @click="selectedImage = null"
+        >
+        <Button
+            class="absolute top-6 right-6 w-10 h-10 flex items-center justify-center rounded-full bg-[#F5EBDD] text-[#75513D] text-2xl shadow-md hover:bg-cream hover:scale-110 transition duration-200"
+            @click="selectedImage = null"
+        >
+           <X :size="22" />
+        </Button>
+
+        <img
+            :src="selectedImage"
+            class="max-w-[90vw] max-h-[85vh] object-contain rounded-md"
+            @click.stop
+        />
+    </div>
+
   </div>
 </template>
 
