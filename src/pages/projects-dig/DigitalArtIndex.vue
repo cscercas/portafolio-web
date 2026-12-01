@@ -4,7 +4,7 @@
 
 <template>
     <div>
-<div class="p-12 md:p-16 flex flex-col justify-center">
+<div class="w-full min-w-0 flex flex-col gap-6">
 
         <h2 class="playfair-display text-3xl mb-10">
           Contents
