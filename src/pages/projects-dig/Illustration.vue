@@ -21,7 +21,18 @@
       A collection of my digital illustrations.
     </p>
 
-    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+  <img src="/images/Manzana.JPG"
+       class="w-full aspect-square object-cover rounded-md" />
+
+  <img src="/images/Nanami.JPG"
+       class="w-full aspect-square object-cover rounded-md" />
+
+  <img src="/images/Playa.JPG"
+       class="w-full aspect-square object-cover rounded-md" />
+
+</div>
 
   </div>
 </template>
