@@ -18,6 +18,33 @@
       A collection of my sculptural projects and experiments with materials and space. Click on the images for a closer look!
     </p>
 
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+        <img src="/images/Venezuela.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Venezuela.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+
+        <img src="/images/Transversal.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Transversal.JPG'"
+           class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+
+        <img src="/images/Cinta.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Cinta.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+
+         <img src="/images/Cigarro.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Cigarro.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+    </div>
+
   </div>
 </template>
 
