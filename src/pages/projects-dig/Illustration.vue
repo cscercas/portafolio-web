@@ -21,18 +21,21 @@
       A collection of my digital illustrations.
     </p>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
 
-  <img src="/images/Manzana.JPG"
-       class="w-full aspect-square object-cover rounded-md" />
+        <img src="/images/Manzana.JPG"
+            class="w-full h-auto rounded-md aspect-square object-contain cursor-pointer hover:opacity-90 transition" />
 
-  <img src="/images/Nanami.JPG"
-       class="w-full aspect-square object-cover rounded-md" />
+        <img src="/images/Nanami.JPG"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
 
-  <img src="/images/Playa.JPG"
-       class="w-full aspect-square object-cover rounded-md" />
+        <img src="/images/Playa.JPG"
+            class="w-full h-auto rounded-md aspect-square object-contain cursor-pointer hover:opacity-90 transition" />
 
-</div>
+         <img src="/images/Atardecer.JPG"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+    </div>
 
   </div>
 </template>
