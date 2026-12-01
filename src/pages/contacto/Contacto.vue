@@ -21,7 +21,15 @@ import { Button } from '@/components/ui/button'
 const { handleSubmit } = useForm()
 
 const onSubmit = handleSubmit((values) => {
-  console.log(values)
+  const subject = encodeURIComponent('Portfolio Contact')
+
+  const body = encodeURIComponent(
+    `Name: ${values.name}\n` +
+    `Email: ${values.email}\n\n` +
+    `Message:\n${values.message}`
+  )
+
+  window.location.href = `mailto:caospiece@gmail.com?subject=${subject}&body=${body}`
 })
 
 const showDiscord = ref(false)
