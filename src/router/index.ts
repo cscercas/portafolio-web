@@ -11,6 +11,7 @@ import Drawing from "@/pages/projects-fis/Drawing.vue";
 import FisProjects from "@/pages/projects-fis/FisProjects.vue";
 import Painting from "@/pages/projects-fis/Painting.vue";
 import Sculpture from "@/pages/projects-fis/Sculpture.vue";
+import TraditionalArtIndex from "@/pages/projects-fis/TraditionalArtIndex.vue";
 
 import { createRouter, createWebHashHistory } from "vue-router";
 
@@ -61,6 +62,11 @@ export const router = createRouter({
       name: 'proyectosfis',
       component: FisProjects,
       children: [ 
+        {
+          path: '',
+          name: 'indexfisico',
+          component: TraditionalArtIndex
+        },
         {
          path: 'drawing',
         name: 'drawing',
