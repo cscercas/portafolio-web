@@ -1,9 +1,24 @@
 <script setup lang="ts">
+import { House } from '@lucide/vue';
+
 
 </script>
 
 <template>
   <main class="min-h-screen bg-cream text-brown p-8">
+
+    <header class="flex justify-between items-center px-8 py-5 border-b border-[#75513D]/30">
+
+    <RouterLink to="/" class="flex items-center gap-2 hover:opacity-70 transition">
+    <House :size="22"  />
+    <span class="text-sm">Home</span>
+    </RouterLink>
+
+    <span class="text-sm tracking-widest">
+        ABOUT ME
+    </span>
+
+    </header>
 
     <h1 class="playfair-display text-4xl text-center mb-10">
       About the Author
@@ -30,8 +45,8 @@
 
       <!-- Image -->
       <div class="flex justify-center">
-        <div class="w-64 h-80 bg-rose rounded-lg">
-          <!-- Your image goes here -->
+        <div class="w-full h-full bg-rose rounded-lg">
+          <img src="/images/Zelista.PNG" alt="About Me" class="w-full h-full object-cover rounded-lg" />
         </div>
       </div>
 
