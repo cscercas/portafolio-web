@@ -238,6 +238,94 @@ const selectedService = ref<string | null>(null)
         </div>
     </div>
 
+    <div v-if="selectedService === 'half-body'">
+    
+        <div
+        v-if="selectedService === 'half-body'"
+        class="fixed inset-0 z-50 bg-brown/80 backdrop-blur-sm flex items-center justify-center p-4"
+        @click="selectedService = null"
+        >
+        <div
+            class="relative bg-cream text-brown w-full max-w-2xl max-h-[85vh] overflow-y-auto rounded-lg shadow-2xl p-8 md:p-10"
+            @click.stop
+        >
+            
+            <Button
+            @click="selectedService = null"
+            class="absolute top-4 right-5 text-2xl hover:opacity-60 transition"
+            >
+            <X :size="22" />
+            </Button>
+
+            <h2 class="playfair-display text-3xl mb-4">
+            Half Body
+            </h2>
+
+            <p class="text-sm leading-7 text-[#75513D] mb-8">
+            A detailed illustration of your favourite character or original character. The illustration is from the waist up.
+            </p>
+
+            
+            <div class="bg-cream rounded-md p-5 mb-8">
+            <h3 class="playfair-display text-xl mb-3">
+                What's included?
+            </h3>
+
+            <ul class="text-sm leading-7 list-disc list-inside">
+                <li>One character half-body illustration</li>
+                <li>Custom background colour</li>
+                <li>High-resolution digital file</li>
+                <li>Minor revisions</li>
+            </ul>
+            </div>
+
+            
+            <h3 class="playfair-display text-2xl mb-2">
+            Pricing options
+            </h3>
+
+            <p class="text-sm text-[#75513D] mb-5">
+            The final price depends on the level of detail and rendering.
+            </p>
+
+            <div class="flex flex-col gap-3 mb-8">
+
+            <div class="border border-[#B9A58E] rounded-md p-4">
+                <h4 class="font-semibold mb-1">Sketch</h4>
+                <p class="text-sm text-[#75513D]">
+                A loose sketch with minimal details ➜ €7
+                </p>
+            </div>
+
+            <div class="border border-[#B9A58E] rounded-md p-4">
+                <h4 class="font-semibold mb-1">Base Color</h4>
+                <p class="text-sm text-[#75513D]">
+                Clean lineart with flat colours and simple shading ➜ €10
+                </p>
+            </div>
+
+            <div class="border border-[#B9A58E] rounded-md p-4">
+                <h4 class="font-semibold mb-1">Full Render</h4>
+                <p class="text-sm text-[#75513D]">
+                Fully rendered artwork with detailed lighting, shading and finishing touches ➜ €15
+                </p>
+            </div>
+
+            </div>
+
+            <div class="bg-cream rounded-md p-5">
+            <h3 class="playfair-display text-xl mb-2">
+                Additional characters
+            </h3>
+
+            <p class="text-sm leading-7 text-[#75513D]">
+                Each additional character adds 50% to the base price.
+            </p>
+            </div>
+
+        </div>
+        </div>
+    </div>
 
     </main>
 
