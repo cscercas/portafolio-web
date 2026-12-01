@@ -36,8 +36,9 @@
       
       
       <main class="w-full min-h-screen px-8 py-10 bg-lightbrown">
-        <section class="grid grid-cols-2 md:grid-cols-5 gap-4 items-end">
+        <section class="grid grid-cols-2 md:grid-cols-5 gap-x-4 gap-y-0 items-end">
 
+          <div>
           <RouterLink
             to="/about-me"
             class="relative flex flex-col items-center justify-between
@@ -54,7 +55,9 @@
 
             <span class="text-3xl">✦</span>
           </RouterLink>
-
+          </div>
+          
+          <div>
           <RouterLink
             to="/proyectos-digitales"
             class="relative flex flex-col items-start justify-between
@@ -72,7 +75,11 @@
 
             <div class="self-end text-5xl">◈</div>
           </RouterLink>
-
+          </div>
+          
+          <div class="col-span-2 h-5 bg-brown rounded-sm shadow-md md:hidden"></div>
+          
+          <div>
           <RouterLink
             to="/proyectos-fisicos"
             class="relative flex flex-col items-center justify-center
@@ -98,10 +105,12 @@
               VOL. 01
             </span>
           </RouterLink>
+          </div>
 
+          <div>
           <RouterLink
             to="/comisiones"
-            class="relative flex flex-col items-center justify-center
+            class="relative flex flex-col items-center justify-center mt-4
             w-full min-h-87.5 md:min-h-112.5
             bg-sage text-[#F5E8D8]
             border-x-8 border-[#687557] shadow-lg
@@ -117,10 +126,14 @@
 
             <span class="text-4xl mt-5">✰</span>
           </RouterLink>
+          </div>
+          
+          <div class="col-span-2 h-5 bg-brown rounded-sm shadow-md md:hidden"></div>
 
+          <div>
           <RouterLink
             to="/contacto"
-            class="relative flex flex-col items-center justify-center
+            class="relative flex flex-col items-center justify-center mt-4
             w-full min-h-87.5 md:min-h-112.5
             bg-plum text-[#F5E8D8]
             border-l-12 border-[#604A5D] shadow-lg
@@ -138,6 +151,7 @@
 
             <span class="absolute bottom-6 left-5 text-4xl">☾</span>
           </RouterLink>
+          </div>
 
         </section>
 
