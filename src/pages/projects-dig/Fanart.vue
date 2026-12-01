@@ -21,6 +21,29 @@ import { X } from '@lucide/vue';
       A selection of fanart inspired by my favourite games, characters and media.
     </p>
 
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+        <img src="/images/Elsa.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Elsa.JPG'"
+            class="w-full h-auto rounded-md aspect-square object-contain cursor-pointer hover:opacity-90 transition" />
+
+        <img src="/images/Pinkiepie.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/Pinkiepie.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+        <img src="/images/ShangTsung.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/ShangTsung.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+         <img src="/images/HomicidalLiu.JPG"
+            alt="Digital illustration"
+            @click="selectedImage = '/images/HomicidalLiu.JPG'"
+            class="w-full aspect-square object-cover rounded-md cursor-pointer hover:opacity-90 transition" />
+
+    </div>
 
   </div>
 </template>
