@@ -6,7 +6,7 @@ import { House } from '@lucide/vue';
 <template>
   <main class="min-h-screen bg-cream text-brown p-8">
 
-    <header class="flex justify-between items-center mb-10">
+    <header class="flex justify-between items-center mb-10 px-8 py-5 border-b border-[#75513D]/30">
 
       <RouterLink to="/" class="flex items-center gap-2 hover:opacity-70">
         <House :size="22" />
@@ -14,8 +14,9 @@ import { House } from '@lucide/vue';
       </RouterLink>
 
       <span class="text-sm tracking-widest">
-        MEL'S LIBRARY
+        TRADITIONAL ART ✐ᝰ.
       </span>
+
 
     </header>
 

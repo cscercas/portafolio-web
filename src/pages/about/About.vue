@@ -15,7 +15,7 @@ import { House } from '@lucide/vue';
     </RouterLink>
 
     <span class="text-sm tracking-widest">
-        ABOUT ME
+        ABOUT ME ˖᯽ ݁˖
     </span>
 
     </header>

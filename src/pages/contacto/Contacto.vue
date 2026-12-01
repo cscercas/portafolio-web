@@ -45,7 +45,10 @@ const showDiscord = ref(false)
         <span class="text-sm">Home</span>
       </RouterLink>
 
-      <span class="text-sm tracking-widest">CONTACT</span>
+      <span class="text-sm tracking-widest">
+      CONTACT ⌯⌲
+      </span>
+
     </header>
 
 
@@ -100,7 +103,7 @@ const showDiscord = ref(false)
                 <Button
                 type="button"
                 @click="showDiscord = false"
-                class="text-xl hover:opacity-60"
+                class="text-xl hover:opacity-60 bg-transparent rounded-full"
                 >
                 <X :size="20" />
                 </Button>

@@ -20,7 +20,7 @@ const selectedService = ref<string | null>(null)
       </RouterLink>
 
       <span class="text-sm tracking-widest">
-        COMMISSIONS
+        COMMISSIONS ⋆˙⟡
       </span>
 
     </header>
